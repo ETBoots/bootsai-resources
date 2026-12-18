@@ -24,7 +24,7 @@ We are not a software company, a surety, an insurer, or a law firm. Nothing here
 - **[playbooks/](playbooks/)** — Guides you can follow over days or weeks. Start with the [30-Day AI Quick-Start for East Tennessee Contractors & Small Businesses](playbooks/contractor-ai-quickstart.md).
 - **[prompts/](prompts/)** — Short, copy-paste prompts for a single task. The first set lives inside the quick-start playbook so the instructions and the cautions stay together.
 - **[checklists/](checklists/)** — One-page lists to print and keep in the office or the truck. The playbook holds the first working lists; this folder is where the tightened versions go.
-- **[tools/](tools/)** — Small utilities, added only when they do one job well and do not ask you to upload a client's file to a stranger's server.
+- **[tools/](tools/)** — Small utilities, added only when they do one job well and do not ask you to upload a client's file to a stranger's server. The [field-notes redactor](tools/field-notes-redactor/) strips prices, phone numbers, emails, street addresses, and names you list from notes on your own computer.
 
 ## How to use it
 
