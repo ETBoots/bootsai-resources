@@ -22,7 +22,7 @@ We are not a software company, a surety, an insurer, or a law firm. Nothing here
 ## What's inside
 
 - **[playbooks/](playbooks/)** — Guides you can follow over days or weeks. Start with the [30-Day AI Quick-Start for East Tennessee Contractors & Small Businesses](playbooks/contractor-ai-quickstart.md).
-- **[prompts/](prompts/)** — Short, copy-paste prompts for a single task. The first set lives inside the quick-start playbook so the instructions and the cautions stay together.
+- **[prompts/](prompts/)** — Short, copy-paste prompts for a single task. The first set lives inside the quick-start playbook so the instructions and the cautions stay together. For weekly job-cost summaries, estimated-versus-actual checks, change-order drafts, and a monthly status note for the owner or bookkeeper, use the [job costing prompt pack](prompts/job-costing-prompt-pack.md).
 - **[checklists/](checklists/)** — One-page lists to print and keep in the office or the truck. The playbook holds the first working lists; this folder is where the tightened versions go. For Oak Ridge corridor, data center, and power or grid work, print the [Oak Ridge supplier AI readiness checklist](checklists/oak-ridge-supplier-ai-readiness.md).
 - **[tools/](tools/)** — Small utilities, added only when they do one job well and do not ask you to upload a client's file to a stranger's server. The [field-notes redactor](tools/field-notes-redactor/) strips prices, phone numbers, emails, street addresses, and names you list from notes on your own computer.
 
