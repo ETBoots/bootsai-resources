@@ -1,0 +1,13 @@
+item,category,quantity,unit,unit_cost,taxable
+Foreman and operator crew,labor,40,hr,85.00,no
+Laborer,labor,32,hr,42.00,no
+Dozer,equipment,24,hr,145.00,no
+Mini excavator,equipment,16,hr,95.00,no
+Plate compactor,equipment,8,hr,28.00,no
+Crusher-run,materials,180,ton,22.50,yes
+18-inch CMP culvert,materials,40,lf,38.00,yes
+Geotextile fabric,materials,220,sy,1.85,yes
+Silt fence,materials,160,lf,2.40,yes
+Trucking crusher-run,hauling,180,ton,8.50,no
+Haul off spoil,hauling,45,cy,14.00,no
+Seed and straw,subcontractor,1,ls,850.00,no
